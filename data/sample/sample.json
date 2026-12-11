@@ -1,0 +1,13 @@
+{"meta": {"documents": 900, "sources": 5, "date_min": "2025-01", "date_max": "2026-11", "grounding_rate": 0.97},
+ "funnel": [["Fetched", 4000], ["De-duplicated", 3300], ["Language OK", 3000], ["Relevant", 1100], ["Extracted", 900]],
+ "source_mix": {"playstore": 450, "youtube": 250, "appstore": 60, "reddit": 90, "trustpilot": 50},
+ "findings": [{"text": "Sample finding: many customers did not think of Urban Company when the next need came.", "n": 120, "ci": "95% CI 18% to 30%", "confidence": "Medium"},
+              {"text": "Sample finding: many used a local provider for small jobs.", "n": 90, "ci": "95% CI 12% to 24%", "confidence": "Medium"}],
+ "reasons": [{"label": "Did not think of Urban Company when the need came", "share": 0.24, "lo": 0.18, "hi": 0.3}, {"label": "Went to a local provider or someone they know", "share": 0.18, "lo": 0.13, "hi": 0.24},
+             {"label": "Did not realise a service was due", "share": 0.14, "lo": 0.1, "hi": 0.19}],
+ "drivers": [{"label": "First job went well, so they trusted it", "share": 0.4, "lo": 0.3, "hi": 0.5}, {"label": "Planned or regular need", "share": 0.3, "lo": 0.22, "hi": 0.4}],
+ "reasons_n": 300, "reasons_coverage": 0.4,
+ "quotes": [{"text": "[Sample quote] I only remembered the app when something broke again.", "source": "playstore", "stage": "did_not_rebook"}],
+ "themes": [{"label": "Did not think of Urban Company when the need came", "definition": "The need came up but they did not think of the app.", "n_docs": 120, "stability": "n/a", "origin": "Codebook"}],
+ "opportunities": [{"title": "Did not think of Urban Company when the need came", "score": 75, "reach": 80, "severity": 55, "proximity": 90, "addressability": 90, "evidence": 70, "robust": true, "blocked": false}],
+ "tone_by_source": {"playstore": {"positive": 300, "negative": 100, "neutral": 50}}, "rebook_status_by_tone": {}, "has_survey": false, "survey": null}
