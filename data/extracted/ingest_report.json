@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-11T06:11:00+00:00",
+ "errors": {},
+ "sources": {
+  "appstore": {
+   "layer": "consumer",
+   "fetched": 500,
+   "relevant": 472,
+   "core": 148,
+   "date_min": "2026-10-24",
+   "date_max": "2026-12-09",
+   "tone": {
+    "positive": 229,
+    "negative": 224,
+    "neutral": 19
+   }
+  },
+  "company_doc": {
+   "layer": "company",
+   "fetched": 197,
+   "relevant": 153,
+   "core": 0,
+   "date_min": "2025-11-01",
+   "date_max": "2026-10-17",
+   "tone": {
+    "neutral": 101,
+    "positive": 46,
+    "negative": 6
+   }
+  },
+  "playstore": {
+   "layer": "consumer",
+   "fetched": 568,
+   "relevant": 420,
+   "core": 74,
+   "date_min": "2024-06-09",
+   "date_max": "2026-12-10",
+   "tone": {
+    "negative": 198,
+    "positive": 129,
+    "neutral": 93
+   }
+  },
+  "survey": {
+   "layer": "survey",
+   "fetched": 20,
+   "relevant": 20,
+   "core": 20,
+   "date_min": "2026-12-05",
+   "date_max": "2026-12-06",
+   "tone": {
+    "neutral": 14,
+    "positive": 6
+   }
+  }
+ },
+ "instahelp_excluded": 0
+}

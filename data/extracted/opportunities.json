@@ -1,0 +1,310 @@
+[
+ {
+  "code": "earlier_booking_unsatisfying",
+  "title": "Earlier booking left them unsure or unhappy",
+  "stage": 5,
+  "score": 75.5,
+  "reach": 100.0,
+  "severity": 94.9,
+  "proximity": 75,
+  "addressability": 30,
+  "evidence": 100.0,
+  "n": 39,
+  "share": 0.9069767441860465,
+  "ci": [
+   0.7839701160146731,
+   0.9632289548966535
+  ],
+  "rank_by_weighting": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "robust": true,
+  "blocked": true,
+  "survey_mentions": 1,
+  "rank": 1
+ },
+ {
+  "code": "booking_friction",
+  "title": "Booking felt hard or confusing",
+  "stage": 5,
+  "score": 58.0,
+  "reach": 15.4,
+  "severity": 91.7,
+  "proximity": 80,
+  "addressability": 75,
+  "evidence": 16.7,
+  "n": 6,
+  "share": 0.13953488372093023,
+  "ci": [
+   0.06555634267713947,
+   0.27263876594425684
+  ],
+  "rank_by_weighting": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "robust": true,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 2
+ },
+ {
+  "code": "used_local_provider",
+  "title": "Went to a local provider or someone they know",
+  "stage": 4,
+  "score": 52.0,
+  "reach": 10.3,
+  "severity": 87.5,
+  "proximity": 85,
+  "addressability": 55,
+  "evidence": 13.3,
+  "n": 4,
+  "share": 0.09302325581395349,
+  "ci": [
+   0.036771045103346514,
+   0.21602988398532677
+  ],
+  "rank_by_weighting": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "robust": true,
+  "blocked": false,
+  "survey_mentions": 1,
+  "rank": 3
+ },
+ {
+  "code": "NEW:poor_customer_support",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 39.3,
+  "reach": 12.8,
+  "severity": 100.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 11.1,
+  "n": 5,
+  "share": 0.11627906976744186,
+  "ci": [
+   0.050703529948620846,
+   0.24479448890641395
+  ],
+  "rank_by_weighting": [
+   4,
+   4,
+   5,
+   4,
+   4
+  ],
+  "robust": true,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 4
+ },
+ {
+  "code": "price_felt_high",
+  "title": "Price felt high (cannot change)",
+  "stage": 5,
+  "score": 36.8,
+  "reach": 15.4,
+  "severity": 91.7,
+  "proximity": 70,
+  "addressability": 0,
+  "evidence": 16.7,
+  "n": 6,
+  "share": 0.13953488372093023,
+  "ci": [
+   0.06555634267713947,
+   0.27263876594425684
+  ],
+  "rank_by_weighting": [
+   5,
+   9,
+   4,
+   11,
+   5
+  ],
+  "robust": false,
+  "blocked": true,
+  "survey_mentions": 0,
+  "rank": 5
+ },
+ {
+  "code": "NEW:availability_issues",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 35.9,
+  "reach": 2.6,
+  "severity": 100.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   6,
+   5,
+   6,
+   5,
+   6
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 6
+ },
+ {
+  "code": "NEW:poor_customer_service",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 35.9,
+  "reach": 2.6,
+  "severity": 100.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   7,
+   6,
+   7,
+   6,
+   7
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 7
+ },
+ {
+  "code": "NEW:refund_issues",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 35.9,
+  "reach": 2.6,
+  "severity": 100.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   8,
+   7,
+   8,
+   7,
+   8
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 8
+ },
+ {
+  "code": "NEW:unfair_charges",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 35.9,
+  "reach": 2.6,
+  "severity": 100.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   9,
+   8,
+   9,
+   8,
+   9
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 9
+ },
+ {
+  "code": "NEW:poor_warranty_service",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 32.1,
+  "reach": 2.6,
+  "severity": 75.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   10,
+   10,
+   10,
+   9,
+   10
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 10
+ },
+ {
+  "code": "NEW:unclear_work_details",
+  "title": "Other reasons",
+  "stage": 3,
+  "score": 28.4,
+  "reach": 2.6,
+  "severity": 50.0,
+  "proximity": 40,
+  "addressability": 40,
+  "evidence": 2.2,
+  "n": 1,
+  "share": 0.023255813953488372,
+  "ci": [
+   0.004116981177419916,
+   0.12059267861216881
+  ],
+  "rank_by_weighting": [
+   11,
+   11,
+   11,
+   10,
+   11
+  ],
+  "robust": false,
+  "blocked": false,
+  "survey_mentions": 0,
+  "rank": 11
+ }
+]

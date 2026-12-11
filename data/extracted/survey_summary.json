@@ -1,0 +1,337 @@
+{
+ "n_responses": 35,
+ "n_never_used": 11,
+ "n_customers": 24,
+ "n_customers_last_6m": 17,
+ "rebooked_yes": 13,
+ "rebooked_no": 9,
+ "rebooked_not_sure": 2,
+ "why_again": {
+  "I remembered Urban Company when the need came up": 7,
+  "The first job went well, so I trusted it": 7,
+  "I needed another service soon after": 5
+ },
+ "why_not": {
+  "I did not need any home service in that time": 8,
+  "The earlier booking left me unsure or unhappy": 1,
+  "I was not sure Urban Company covered that need": 1,
+  "I needed something but used a local provider or someone I know": 1
+ },
+ "why_not_as_codes": {
+  "no_need_in_window": 8,
+  "earlier_booking_unsatisfying": 1,
+  "unsure_uc_covers_need": 1,
+  "used_local_provider": 1
+ },
+ "would_help_as_codes": {
+  "did_not_know_service_due": 12,
+  "unsure_uc_covers_need": 8
+ },
+ "everything_went_well": 22,
+ "expectation": {
+  "Nothing, the job was completed": 14,
+  "A check that everything was fine": 6,
+  "Better app based suggestions on what else my home may need": 6,
+  "An easy way to get help if the problem comes back": 5,
+  "A reminder when the service is due again": 4,
+  "Issue was completely sorted, so no expectations further": 1
+ },
+ "turned_to": {
+  "Urban Company": 16,
+  "A local provider I already know": 3,
+  "I have not needed any since": 2,
+  "A recommendation from a neighbour or society group": 2,
+  "Online search or another app": 1
+ },
+ "thinks": {
+  "I use them when the need arises": 12,
+  "I plan them ahead on a regular schedule": 6,
+  "A mix of planned and urgent": 6
+ },
+ "would_help": {
+  "Nothing needed": 14,
+  "I will use it when the need comes": 14,
+  "Knowing which service my home needs and when": 9,
+  "Clearer information on which service or professional suits my job": 8,
+  "A reminder when a service is due": 3
+ },
+ "segments": {
+  "need_decision": {
+   "A special occasion (guests, a festival, moving in or out)": {
+    "customers": 3,
+    "rebooked_yes": 1,
+    "rebooked_no": 2,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "It was a regular, planned job (Eg: yearly deep clean)": {
+    "customers": 10,
+    "rebooked_yes": 10,
+    "rebooked_no": 0,
+    "not_sure": 0,
+    "rebooked_share": 1.0
+   },
+   "Reliable": {
+    "customers": 1,
+    "rebooked_yes": 0,
+    "rebooked_no": 0,
+    "not_sure": 1,
+    "rebooked_share": null
+   },
+   "Shifted to new residence": {
+    "customers": 4,
+    "rebooked_yes": 1,
+    "rebooked_no": 2,
+    "not_sure": 1,
+    "rebooked_share": null
+   },
+   "Something broke or became urgent": {
+    "customers": 6,
+    "rebooked_yes": 1,
+    "rebooked_no": 5,
+    "not_sure": 0,
+    "rebooked_share": 0.167
+   }
+  },
+  "category": {
+   "AC service or any other appliance repair": {
+    "customers": 2,
+    "rebooked_yes": 1,
+    "rebooked_no": 1,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "All of the above except Salon": {
+    "customers": 1,
+    "rebooked_yes": 1,
+    "rebooked_no": 0,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Cleaning (deep clean, bathroom, kitchen, sofa)": {
+    "customers": 16,
+    "rebooked_yes": 10,
+    "rebooked_no": 4,
+    "not_sure": 2,
+    "rebooked_share": 0.714
+   },
+   "Plumbing, electrician or carpentry": {
+    "customers": 4,
+    "rebooked_yes": 1,
+    "rebooked_no": 3,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Salon, beauty or massage at home": {
+    "customers": 1,
+    "rebooked_yes": 0,
+    "rebooked_no": 1,
+    "not_sure": 0,
+    "rebooked_share": null
+   }
+  },
+  "found": {
+   "A friend or family member recommended it": {
+    "customers": 12,
+    "rebooked_yes": 8,
+    "rebooked_no": 4,
+    "not_sure": 0,
+    "rebooked_share": 0.667
+   },
+   "I found online when I needed the service": {
+    "customers": 6,
+    "rebooked_yes": 2,
+    "rebooked_no": 2,
+    "not_sure": 2,
+    "rebooked_share": null
+   },
+   "I saw an ad, a video or social media post": {
+    "customers": 6,
+    "rebooked_yes": 3,
+    "rebooked_no": 3,
+    "not_sure": 0,
+    "rebooked_share": 0.5
+   }
+  },
+  "total_bookings": {
+   "More than thrice": {
+    "customers": 10,
+    "rebooked_yes": 8,
+    "rebooked_no": 0,
+    "not_sure": 2,
+    "rebooked_share": 1.0
+   },
+   "Once": {
+    "customers": 6,
+    "rebooked_yes": 1,
+    "rebooked_no": 5,
+    "not_sure": 0,
+    "rebooked_share": 0.167
+   },
+   "Thrice": {
+    "customers": 4,
+    "rebooked_yes": 1,
+    "rebooked_no": 3,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Twice": {
+    "customers": 4,
+    "rebooked_yes": 3,
+    "rebooked_no": 1,
+    "not_sure": 0,
+    "rebooked_share": null
+   }
+  },
+  "thinks": {
+   "A mix of planned and urgent": {
+    "customers": 6,
+    "rebooked_yes": 3,
+    "rebooked_no": 2,
+    "not_sure": 1,
+    "rebooked_share": 0.6
+   },
+   "I plan them ahead on a regular schedule": {
+    "customers": 6,
+    "rebooked_yes": 4,
+    "rebooked_no": 2,
+    "not_sure": 0,
+    "rebooked_share": 0.667
+   },
+   "I use them when the need arises": {
+    "customers": 12,
+    "rebooked_yes": 6,
+    "rebooked_no": 5,
+    "not_sure": 1,
+    "rebooked_share": 0.545
+   }
+  },
+  "household": {
+   "Family with children": {
+    "customers": 5,
+    "rebooked_yes": 3,
+    "rebooked_no": 1,
+    "not_sure": 1,
+    "rebooked_share": null
+   },
+   "Friends": {
+    "customers": 6,
+    "rebooked_yes": 2,
+    "rebooked_no": 4,
+    "not_sure": 0,
+    "rebooked_share": 0.333
+   },
+   "I live alone": {
+    "customers": 5,
+    "rebooked_yes": 3,
+    "rebooked_no": 2,
+    "not_sure": 0,
+    "rebooked_share": 0.6
+   },
+   "Partner or spouse, no children": {
+    "customers": 1,
+    "rebooked_yes": 0,
+    "rebooked_no": 0,
+    "not_sure": 1,
+    "rebooked_share": null
+   },
+   "With parents or extended family": {
+    "customers": 7,
+    "rebooked_yes": 5,
+    "rebooked_no": 2,
+    "not_sure": 0,
+    "rebooked_share": 0.714
+   }
+  },
+  "city": {
+   "Any other": {
+    "customers": 2,
+    "rebooked_yes": 2,
+    "rebooked_no": 0,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Bengaluru": {
+    "customers": 11,
+    "rebooked_yes": 5,
+    "rebooked_no": 5,
+    "not_sure": 1,
+    "rebooked_share": 0.5
+   },
+   "Chennai": {
+    "customers": 7,
+    "rebooked_yes": 4,
+    "rebooked_no": 2,
+    "not_sure": 1,
+    "rebooked_share": 0.667
+   },
+   "Hyderabad": {
+    "customers": 3,
+    "rebooked_yes": 2,
+    "rebooked_no": 1,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Mumbai": {
+    "customers": 1,
+    "rebooked_yes": 0,
+    "rebooked_no": 1,
+    "not_sure": 0,
+    "rebooked_share": null
+   }
+  },
+  "home": {
+   "Owned flat or house": {
+    "customers": 4,
+    "rebooked_yes": 4,
+    "rebooked_no": 0,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Rented flat or house": {
+    "customers": 20,
+    "rebooked_yes": 9,
+    "rebooked_no": 9,
+    "not_sure": 2,
+    "rebooked_share": 0.5
+   }
+  },
+  "turned_to": {
+   "A local provider I already know": {
+    "customers": 3,
+    "rebooked_yes": 0,
+    "rebooked_no": 3,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "A recommendation from a neighbour or society group": {
+    "customers": 2,
+    "rebooked_yes": 2,
+    "rebooked_no": 0,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "I have not needed any since": {
+    "customers": 2,
+    "rebooked_yes": 0,
+    "rebooked_no": 2,
+    "not_sure": 0,
+    "rebooked_share": null
+   },
+   "Online search or another app": {
+    "customers": 1,
+    "rebooked_yes": 0,
+    "rebooked_no": 0,
+    "not_sure": 1,
+    "rebooked_share": null
+   },
+   "Urban Company": {
+    "customers": 16,
+    "rebooked_yes": 11,
+    "rebooked_no": 4,
+    "not_sure": 1,
+    "rebooked_share": 0.733
+   }
+  }
+ }
+}

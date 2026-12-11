@@ -1,0 +1,666 @@
+{
+ "meta": {
+  "documents": 136,
+  "sources": 2,
+  "date_min": "2024-11",
+  "date_max": "2026-12",
+  "grounding_rate": 0.881
+ },
+ "funnel": [
+  [
+   "Fetched",
+   1285
+  ],
+  [
+   "De-duplicated",
+   1228
+  ],
+  [
+   "Language OK",
+   1105
+  ],
+  [
+   "Relevant",
+   1065
+  ],
+  [
+   "Extracted",
+   136
+  ]
+ ],
+ "source_mix": {
+  "appstore": 97,
+  "playstore": 39
+ },
+ "findings": [
+  {
+   "text": "Earlier booking left them unsure or unhappy: 91% of non-returners with a stated barrier.",
+   "n": 39,
+   "ci": "95% CI 78% to 96%",
+   "confidence": "Medium"
+  },
+  {
+   "text": "Booking felt hard or confusing: 14% of non-returners with a stated barrier.",
+   "n": 6,
+   "ci": "95% CI 7% to 27%",
+   "confidence": "Low"
+  },
+  {
+   "text": "Price felt high (cannot change): 14% of non-returners with a stated barrier.",
+   "n": 6,
+   "ci": "95% CI 7% to 27%",
+   "confidence": "Low"
+  }
+ ],
+ "reasons": [
+  {
+   "label": "Earlier booking left them unsure or unhappy",
+   "share": 0.9069767441860465,
+   "lo": 0.7839701160146731,
+   "hi": 0.9632289548966535
+  },
+  {
+   "label": "Booking felt hard or confusing",
+   "share": 0.13953488372093023,
+   "lo": 0.06555634267713947,
+   "hi": 0.27263876594425684
+  },
+  {
+   "label": "Price felt high (cannot change)",
+   "share": 0.13953488372093023,
+   "lo": 0.06555634267713947,
+   "hi": 0.27263876594425684
+  },
+  {
+   "label": "Poor customer support",
+   "share": 0.11627906976744186,
+   "lo": 0.050703529948620846,
+   "hi": 0.24479448890641395
+  },
+  {
+   "label": "Went to a local provider or someone they know",
+   "share": 0.09302325581395349,
+   "lo": 0.036771045103346514,
+   "hi": 0.21602988398532677
+  },
+  {
+   "label": "Availability issues",
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881
+  },
+  {
+   "label": "Poor customer service",
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881
+  },
+  {
+   "label": "Poor warranty service",
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881
+  }
+ ],
+ "drivers": [
+  {
+   "label": "First job went well, so they trusted it",
+   "share": 1.0,
+   "lo": 0.7411599827511859,
+   "hi": 1
+  },
+  {
+   "label": "Booking was easy",
+   "share": 0.09090909090909091,
+   "lo": 0.016231752262825964,
+   "hi": 0.3773646254862038
+  }
+ ],
+ "reasons_n": 43,
+ "reasons_coverage": 0.412,
+ "quotes": [
+  {
+   "text": "salon guys cancel at last moment",
+   "source": "playstore",
+   "stage": "unknown"
+  },
+  {
+   "text": "The service was not satisfactory.",
+   "source": "appstore",
+   "stage": "did_not_rebook"
+  },
+  {
+   "text": "pest control service was not good.",
+   "source": "playstore",
+   "stage": "did_not_rebook"
+  }
+ ],
+ "themes": [
+  {
+   "label": "Earlier booking left them unsure or unhappy",
+   "definition": "The earlier booking left them unsure or unhappy.",
+   "n_docs": 61,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "First job went well, so they trusted it",
+   "definition": "The first job went well, so they trusted it again.",
+   "n_docs": 32,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "Price felt high (cannot change)",
+   "definition": "Price felt high (outside what a customer-side feature can change).",
+   "n_docs": 16,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "Booking felt hard or confusing",
+   "definition": "Booking or rescheduling felt hard or confusing.",
+   "n_docs": 12,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "Poor customer support",
+   "definition": "Newly discovered label proposed by the extractor; review before use.",
+   "n_docs": 6,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Discovered"
+  },
+  {
+   "label": "Went to a local provider or someone they know",
+   "definition": "Used a local provider, neighbour or someone they know.",
+   "n_docs": 4,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "Booking was easy",
+   "definition": "Booking was easy.",
+   "n_docs": 2,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Codebook"
+  },
+  {
+   "label": "Availability issues",
+   "definition": "Newly discovered label proposed by the extractor; review before use.",
+   "n_docs": 1,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Discovered"
+  },
+  {
+   "label": "Communication barrier",
+   "definition": "Newly discovered label proposed by the extractor; review before use.",
+   "n_docs": 1,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Discovered"
+  },
+  {
+   "label": "Incomplete service offering",
+   "definition": "Newly discovered label proposed by the extractor; review before use.",
+   "n_docs": 1,
+   "stability": "Not assessed (no clustering run)",
+   "origin": "Discovered"
+  }
+ ],
+ "opportunities": [
+  {
+   "title": "Earlier booking left them unsure or unhappy",
+   "score": 75.5,
+   "reach": 100.0,
+   "severity": 94.9,
+   "proximity": 75,
+   "addressability": 30,
+   "evidence": 100.0,
+   "robust": true,
+   "blocked": true
+  },
+  {
+   "title": "Booking felt hard or confusing",
+   "score": 58.0,
+   "reach": 15.4,
+   "severity": 91.7,
+   "proximity": 80,
+   "addressability": 75,
+   "evidence": 16.7,
+   "robust": true,
+   "blocked": false
+  },
+  {
+   "title": "Went to a local provider or someone they know",
+   "score": 52.0,
+   "reach": 10.3,
+   "severity": 87.5,
+   "proximity": 85,
+   "addressability": 55,
+   "evidence": 13.3,
+   "robust": true,
+   "blocked": false
+  },
+  {
+   "title": "Other reasons",
+   "score": 39.3,
+   "reach": 12.8,
+   "severity": 100.0,
+   "proximity": 40,
+   "addressability": 40,
+   "evidence": 11.1,
+   "robust": true,
+   "blocked": false
+  },
+  {
+   "title": "Price felt high (cannot change)",
+   "score": 36.8,
+   "reach": 15.4,
+   "severity": 91.7,
+   "proximity": 70,
+   "addressability": 0,
+   "evidence": 16.7,
+   "robust": false,
+   "blocked": true
+  },
+  {
+   "title": "Other reasons",
+   "score": 35.9,
+   "reach": 2.6,
+   "severity": 100.0,
+   "proximity": 40,
+   "addressability": 40,
+   "evidence": 2.2,
+   "robust": false,
+   "blocked": false
+  },
+  {
+   "title": "Other reasons",
+   "score": 35.9,
+   "reach": 2.6,
+   "severity": 100.0,
+   "proximity": 40,
+   "addressability": 40,
+   "evidence": 2.2,
+   "robust": false,
+   "blocked": false
+  },
+  {
+   "title": "Other reasons",
+   "score": 35.9,
+   "reach": 2.6,
+   "severity": 100.0,
+   "proximity": 40,
+   "addressability": 40,
+   "evidence": 2.2,
+   "robust": false,
+   "blocked": false
+  }
+ ],
+ "tone_by_source": {
+  "appstore": {
+   "negative": 50,
+   "positive": 42,
+   "neutral": 5
+  },
+  "playstore": {
+   "negative": 18,
+   "positive": 14,
+   "neutral": 7
+  }
+ },
+ "rebook_status_by_tone": {
+  "negative": {
+   "did_not_rebook": 44,
+   "unknown": 20,
+   "considering": 4
+  },
+  "neutral": {
+   "unknown": 11,
+   "rebooked_same": 1
+  },
+  "positive": {
+   "unknown": 41,
+   "rebooked_same": 11,
+   "considering": 4
+  }
+ },
+ "has_survey": true,
+ "survey": {
+  "n_responses": 35,
+  "n_never_used": 11,
+  "n_customers": 24,
+  "n_customers_last_6m": 17,
+  "rebooked_yes": 13,
+  "rebooked_no": 9,
+  "rebooked_not_sure": 2,
+  "why_again": {
+   "I remembered Urban Company when the need came up": 7,
+   "The first job went well, so I trusted it": 7,
+   "I needed another service soon after": 5
+  },
+  "why_not": {
+   "I did not need any home service in that time": 8,
+   "The earlier booking left me unsure or unhappy": 1,
+   "I was not sure Urban Company covered that need": 1,
+   "I needed something but used a local provider or someone I know": 1
+  },
+  "why_not_as_codes": {
+   "no_need_in_window": 8,
+   "earlier_booking_unsatisfying": 1,
+   "unsure_uc_covers_need": 1,
+   "used_local_provider": 1
+  },
+  "would_help_as_codes": {
+   "did_not_know_service_due": 12,
+   "unsure_uc_covers_need": 8
+  },
+  "everything_went_well": 22,
+  "expectation": {
+   "Nothing, the job was completed": 14,
+   "A check that everything was fine": 6,
+   "Better app based suggestions on what else my home may need": 6,
+   "An easy way to get help if the problem comes back": 5,
+   "A reminder when the service is due again": 4,
+   "Issue was completely sorted, so no expectations further": 1
+  },
+  "turned_to": {
+   "Urban Company": 16,
+   "A local provider I already know": 3,
+   "I have not needed any since": 2,
+   "A recommendation from a neighbour or society group": 2,
+   "Online search or another app": 1
+  },
+  "thinks": {
+   "I use them when the need arises": 12,
+   "I plan them ahead on a regular schedule": 6,
+   "A mix of planned and urgent": 6
+  },
+  "would_help": {
+   "Nothing needed": 14,
+   "I will use it when the need comes": 14,
+   "Knowing which service my home needs and when": 9,
+   "Clearer information on which service or professional suits my job": 8,
+   "A reminder when a service is due": 3
+  },
+  "segments": {
+   "need_decision": {
+    "A special occasion (guests, a festival, moving in or out)": {
+     "customers": 3,
+     "rebooked_yes": 1,
+     "rebooked_no": 2,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "It was a regular, planned job (Eg: yearly deep clean)": {
+     "customers": 10,
+     "rebooked_yes": 10,
+     "rebooked_no": 0,
+     "not_sure": 0,
+     "rebooked_share": 1.0
+    },
+    "Reliable": {
+     "customers": 1,
+     "rebooked_yes": 0,
+     "rebooked_no": 0,
+     "not_sure": 1,
+     "rebooked_share": null
+    },
+    "Shifted to new residence": {
+     "customers": 4,
+     "rebooked_yes": 1,
+     "rebooked_no": 2,
+     "not_sure": 1,
+     "rebooked_share": null
+    },
+    "Something broke or became urgent": {
+     "customers": 6,
+     "rebooked_yes": 1,
+     "rebooked_no": 5,
+     "not_sure": 0,
+     "rebooked_share": 0.167
+    }
+   },
+   "category": {
+    "AC service or any other appliance repair": {
+     "customers": 2,
+     "rebooked_yes": 1,
+     "rebooked_no": 1,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "All of the above except Salon": {
+     "customers": 1,
+     "rebooked_yes": 1,
+     "rebooked_no": 0,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Cleaning (deep clean, bathroom, kitchen, sofa)": {
+     "customers": 16,
+     "rebooked_yes": 10,
+     "rebooked_no": 4,
+     "not_sure": 2,
+     "rebooked_share": 0.714
+    },
+    "Plumbing, electrician or carpentry": {
+     "customers": 4,
+     "rebooked_yes": 1,
+     "rebooked_no": 3,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Salon, beauty or massage at home": {
+     "customers": 1,
+     "rebooked_yes": 0,
+     "rebooked_no": 1,
+     "not_sure": 0,
+     "rebooked_share": null
+    }
+   },
+   "found": {
+    "A friend or family member recommended it": {
+     "customers": 12,
+     "rebooked_yes": 8,
+     "rebooked_no": 4,
+     "not_sure": 0,
+     "rebooked_share": 0.667
+    },
+    "I found online when I needed the service": {
+     "customers": 6,
+     "rebooked_yes": 2,
+     "rebooked_no": 2,
+     "not_sure": 2,
+     "rebooked_share": null
+    },
+    "I saw an ad, a video or social media post": {
+     "customers": 6,
+     "rebooked_yes": 3,
+     "rebooked_no": 3,
+     "not_sure": 0,
+     "rebooked_share": 0.5
+    }
+   },
+   "total_bookings": {
+    "More than thrice": {
+     "customers": 10,
+     "rebooked_yes": 8,
+     "rebooked_no": 0,
+     "not_sure": 2,
+     "rebooked_share": 1.0
+    },
+    "Once": {
+     "customers": 6,
+     "rebooked_yes": 1,
+     "rebooked_no": 5,
+     "not_sure": 0,
+     "rebooked_share": 0.167
+    },
+    "Thrice": {
+     "customers": 4,
+     "rebooked_yes": 1,
+     "rebooked_no": 3,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Twice": {
+     "customers": 4,
+     "rebooked_yes": 3,
+     "rebooked_no": 1,
+     "not_sure": 0,
+     "rebooked_share": null
+    }
+   },
+   "thinks": {
+    "A mix of planned and urgent": {
+     "customers": 6,
+     "rebooked_yes": 3,
+     "rebooked_no": 2,
+     "not_sure": 1,
+     "rebooked_share": 0.6
+    },
+    "I plan them ahead on a regular schedule": {
+     "customers": 6,
+     "rebooked_yes": 4,
+     "rebooked_no": 2,
+     "not_sure": 0,
+     "rebooked_share": 0.667
+    },
+    "I use them when the need arises": {
+     "customers": 12,
+     "rebooked_yes": 6,
+     "rebooked_no": 5,
+     "not_sure": 1,
+     "rebooked_share": 0.545
+    }
+   },
+   "household": {
+    "Family with children": {
+     "customers": 5,
+     "rebooked_yes": 3,
+     "rebooked_no": 1,
+     "not_sure": 1,
+     "rebooked_share": null
+    },
+    "Friends": {
+     "customers": 6,
+     "rebooked_yes": 2,
+     "rebooked_no": 4,
+     "not_sure": 0,
+     "rebooked_share": 0.333
+    },
+    "I live alone": {
+     "customers": 5,
+     "rebooked_yes": 3,
+     "rebooked_no": 2,
+     "not_sure": 0,
+     "rebooked_share": 0.6
+    },
+    "Partner or spouse, no children": {
+     "customers": 1,
+     "rebooked_yes": 0,
+     "rebooked_no": 0,
+     "not_sure": 1,
+     "rebooked_share": null
+    },
+    "With parents or extended family": {
+     "customers": 7,
+     "rebooked_yes": 5,
+     "rebooked_no": 2,
+     "not_sure": 0,
+     "rebooked_share": 0.714
+    }
+   },
+   "city": {
+    "Any other": {
+     "customers": 2,
+     "rebooked_yes": 2,
+     "rebooked_no": 0,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Bengaluru": {
+     "customers": 11,
+     "rebooked_yes": 5,
+     "rebooked_no": 5,
+     "not_sure": 1,
+     "rebooked_share": 0.5
+    },
+    "Chennai": {
+     "customers": 7,
+     "rebooked_yes": 4,
+     "rebooked_no": 2,
+     "not_sure": 1,
+     "rebooked_share": 0.667
+    },
+    "Hyderabad": {
+     "customers": 3,
+     "rebooked_yes": 2,
+     "rebooked_no": 1,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Mumbai": {
+     "customers": 1,
+     "rebooked_yes": 0,
+     "rebooked_no": 1,
+     "not_sure": 0,
+     "rebooked_share": null
+    }
+   },
+   "home": {
+    "Owned flat or house": {
+     "customers": 4,
+     "rebooked_yes": 4,
+     "rebooked_no": 0,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Rented flat or house": {
+     "customers": 20,
+     "rebooked_yes": 9,
+     "rebooked_no": 9,
+     "not_sure": 2,
+     "rebooked_share": 0.5
+    }
+   },
+   "turned_to": {
+    "A local provider I already know": {
+     "customers": 3,
+     "rebooked_yes": 0,
+     "rebooked_no": 3,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "A recommendation from a neighbour or society group": {
+     "customers": 2,
+     "rebooked_yes": 2,
+     "rebooked_no": 0,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "I have not needed any since": {
+     "customers": 2,
+     "rebooked_yes": 0,
+     "rebooked_no": 2,
+     "not_sure": 0,
+     "rebooked_share": null
+    },
+    "Online search or another app": {
+     "customers": 1,
+     "rebooked_yes": 0,
+     "rebooked_no": 0,
+     "not_sure": 1,
+     "rebooked_share": null
+    },
+    "Urban Company": {
+     "customers": 16,
+     "rebooked_yes": 11,
+     "rebooked_no": 4,
+     "not_sure": 1,
+     "rebooked_share": 0.733
+    }
+   }
+  }
+ }
+}

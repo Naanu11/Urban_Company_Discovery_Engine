@@ -1,0 +1,522 @@
+[
+ {
+  "theme_id": "earlier_booking_unsatisfying",
+  "label": "Earlier booking left them unsure or unhappy",
+  "direction": "barrier",
+  "definition": "The earlier booking left them unsure or unhappy.",
+  "n_docs": 61,
+  "source_dist": {
+   "appstore": 44,
+   "playstore": 17
+  },
+  "category_dist": {
+   "ac_appliance": 22,
+   "cleaning": 18,
+   "salon": 7,
+   "unknown": 7,
+   "handyman": 3,
+   "pest_paint": 2,
+   "other": 2
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "salon guys cancel at last moment",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=242238d8-70f8-42d2-a4e5-29d99b194b2b"
+   },
+   {
+    "text": "The service was not satisfactory.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "pest control service was not good.",
+    "source": "playstore",
+    "stage": "did_not_rebook",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=3a8b2286-dac2-464b-bea7-9d22a74eacb3"
+   }
+  ]
+ },
+ {
+  "theme_id": "booked_again_good_experience",
+  "label": "First job went well, so they trusted it",
+  "direction": "driver",
+  "definition": "The first job went well, so they trusted it again.",
+  "n_docs": 32,
+  "source_dist": {
+   "appstore": 25,
+   "playstore": 7
+  },
+  "category_dist": {
+   "cleaning": 17,
+   "salon": 6,
+   "ac_appliance": 5,
+   "other": 2,
+   "unknown": 1,
+   "handyman": 1
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Very good",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "Good service",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "Good experience",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "price_felt_high",
+  "label": "Price felt high (cannot change)",
+  "direction": "barrier",
+  "definition": "Price felt high (outside what a customer-side feature can change).",
+  "n_docs": 16,
+  "source_dist": {
+   "appstore": 10,
+   "playstore": 6
+  },
+  "category_dist": {
+   "cleaning": 5,
+   "salon": 4,
+   "handyman": 3,
+   "unknown": 3,
+   "ac_appliance": 1
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Prices are a bit higher.",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "Higher rates. Rates are getting so high",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "iam eh regular costumer..but no discount",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=7506ab80-063b-49a3-9cae-aaa57bc074ba"
+   }
+  ]
+ },
+ {
+  "theme_id": "booking_friction",
+  "label": "Booking felt hard or confusing",
+  "direction": "barrier",
+  "definition": "Booking or rescheduling felt hard or confusing.",
+  "n_docs": 12,
+  "source_dist": {
+   "appstore": 7,
+   "playstore": 5
+  },
+  "category_dist": {
+   "ac_appliance": 5,
+   "unknown": 3,
+   "cleaning": 2,
+   "handyman": 2
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "The App is not showing me previous bookings.",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=07cc89cf-5d58-4b6e-a790-6fecfcf198a4"
+   },
+   {
+    "text": "in spite of booking no professional is available",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=72691238-692e-4b28-a7ed-94ecf421d30d"
+   },
+   {
+    "text": "Hard to contact help centre... It\u2019s somewhat scam ..they keep you on hold",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:poor_customer_support",
+  "label": "Poor customer support",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 6,
+  "source_dist": {
+   "appstore": 6
+  },
+  "category_dist": {
+   "ac_appliance": 3,
+   "salon": 1,
+   "cleaning": 1,
+   "other": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Customer support promised action, but there are no updates and calls are unanswered.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "After constant follow-ups and arguments for over 7 days, I was only able to get a refund of \u20b91,500.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "When I raised it, the response from Urban Clap felt like blaming me instead, and I was spoken to rudely.",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "used_local_provider",
+  "label": "Went to a local provider or someone they know",
+  "direction": "barrier",
+  "definition": "Used a local provider, neighbour or someone they know.",
+  "n_docs": 4,
+  "source_dist": {
+   "appstore": 3,
+   "playstore": 1
+  },
+  "category_dist": {
+   "ac_appliance": 3,
+   "handyman": 1
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Better use local vendor.",
+    "source": "playstore",
+    "stage": "did_not_rebook",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=a99263ac-22b9-4837-97ea-2150e81dc3f1"
+   },
+   {
+    "text": "prefer local people going forward",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "rely solely on local service providers.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "booked_again_easy",
+  "label": "Booking was easy",
+  "direction": "driver",
+  "definition": "Booking was easy.",
+  "n_docs": 2,
+  "source_dist": {
+   "appstore": 2
+  },
+  "category_dist": {
+   "other": 1,
+   "cleaning": 1
+  },
+  "origin": "Codebook",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Very convenient and excellent service",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   },
+   {
+    "text": "Booking was user-friendly and hassle-free.",
+    "source": "appstore",
+    "stage": "rebooked_same",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:availability_issues",
+  "label": "Availability issues",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "ac_appliance": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "if I search AC servicing I will see the service but then it tells me it\u2019s not available in my area and there is nothing I can do about it.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:communication_barrier",
+  "label": "Communication barrier",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "playstore": 1
+  },
+  "category_dist": {
+   "cleaning": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Malayali and Hindi persons it tough to communicate with them",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=164bb6cc-460c-491f-915b-337a0b84f19c"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:incomplete_service_offering",
+  "label": "Incomplete service offering",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "salon": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "company should include butt waxing in full body wax",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:misinformation_from_provider",
+  "label": "Misinformation from provider",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "playstore": 1
+  },
+  "category_dist": {
+   "cleaning": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "the first person who came and visited said me that the bathroom cannot be cleaned because it needs the intense cleaning so he said me to cancel the booking",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=164bb6cc-460c-491f-915b-337a0b84f19c"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:missing_services",
+  "label": "Missing services",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "salon": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "Hydra facial,Casmara facial,hair spa,Hair highlight ing should be included and provided",
+    "source": "appstore",
+    "stage": "unknown",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:poor_customer_service",
+  "label": "Poor customer service",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "unknown": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "there is no customer service and no responsibility",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:poor_warranty_service",
+  "label": "Poor warranty service",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "playstore": 1
+  },
+  "category_dist": {
+   "pest_paint": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "I had requested for service in warranty period but no official has visited.",
+    "source": "playstore",
+    "stage": "did_not_rebook",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=3a8b2286-dac2-464b-bea7-9d22a74eacb3"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:refund_issues",
+  "label": "Refund issues",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "cleaning": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "they won\u2019t give refund easily and officially they informed that it will be refunded but they won\u2019t do.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:unclear_service_scope",
+  "label": "Unclear service scope",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "playstore": 1
+  },
+  "category_dist": {
+   "cleaning": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "it would be better to clearly mention the services they mentioned. For example, they mentioned cobweb cleaning service in the living room services, but I got to know that is only for the fan.",
+    "source": "playstore",
+    "stage": "unknown",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=09c4b860-042d-4607-8469-8a82509e9a34"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:unclear_work_details",
+  "label": "Unclear work details",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "playstore": 1
+  },
+  "category_dist": {
+   "cleaning": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "work details are confusion. I booked hall, 2 bedroom cleaining. but tecnician told only doors, glass and window is included, no floor cleaning",
+    "source": "playstore",
+    "stage": "did_not_rebook",
+    "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=6d2415f6-697a-47a7-b5b5-c240144d4f17"
+   }
+  ]
+ },
+ {
+  "theme_id": "NEW:unfair_charges",
+  "label": "Unfair charges",
+  "direction": "barrier",
+  "definition": "Newly discovered label proposed by the extractor; review before use.",
+  "n_docs": 1,
+  "source_dist": {
+   "appstore": 1
+  },
+  "category_dist": {
+   "salon": 1
+  },
+  "origin": "Discovered",
+  "stability": "Not assessed (no clustering run)",
+  "top_quotes": [
+   {
+    "text": "When I asked why they were withholding the remaining \u20b91,028 despite clearly failing to deliver the service, they said they were charging it as a fee for the professional visiting my house.",
+    "source": "appstore",
+    "stage": "did_not_rebook",
+    "url": "https://apps.apple.com/in/app/id1032480595"
+   }
+  ]
+ }
+]

@@ -1,0 +1,312 @@
+{
+ "n_docs": 136,
+ "n_returners": 12,
+ "n_non_returners": 44,
+ "n_non_returners_with_barrier": 43,
+ "n_returners_with_driver": 11,
+ "status_coverage": 0.412,
+ "barriers": [
+  {
+   "code": "earlier_booking_unsatisfying",
+   "label": "Earlier booking left them unsure or unhappy",
+   "n": 39,
+   "share": 0.9069767441860465,
+   "lo": 0.7839701160146731,
+   "hi": 0.9632289548966535,
+   "n_sources": 2,
+   "mean_severity": 4.794871794871795,
+   "play_reweighted": null
+  },
+  {
+   "code": "booking_friction",
+   "label": "Booking felt hard or confusing",
+   "n": 6,
+   "share": 0.13953488372093023,
+   "lo": 0.06555634267713947,
+   "hi": 0.27263876594425684,
+   "n_sources": 2,
+   "mean_severity": 4.666666666666667,
+   "play_reweighted": null
+  },
+  {
+   "code": "price_felt_high",
+   "label": "Price felt high (cannot change)",
+   "n": 6,
+   "share": 0.13953488372093023,
+   "lo": 0.06555634267713947,
+   "hi": 0.27263876594425684,
+   "n_sources": 2,
+   "mean_severity": 4.666666666666667,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:poor_customer_support",
+   "label": "Poor customer support",
+   "n": 5,
+   "share": 0.11627906976744186,
+   "lo": 0.050703529948620846,
+   "hi": 0.24479448890641395,
+   "n_sources": 1,
+   "mean_severity": 5.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "used_local_provider",
+   "label": "Went to a local provider or someone they know",
+   "n": 4,
+   "share": 0.09302325581395349,
+   "lo": 0.036771045103346514,
+   "hi": 0.21602988398532677,
+   "n_sources": 2,
+   "mean_severity": 4.5,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:availability_issues",
+   "label": "Availability issues",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 5.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:poor_customer_service",
+   "label": "Poor customer service",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 5.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:poor_warranty_service",
+   "label": "Poor warranty service",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 4.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:refund_issues",
+   "label": "Refund issues",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 5.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:unclear_work_details",
+   "label": "Unclear work details",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 3.0,
+   "play_reweighted": null
+  },
+  {
+   "code": "NEW:unfair_charges",
+   "label": "Unfair charges",
+   "n": 1,
+   "share": 0.023255813953488372,
+   "lo": 0.004116981177419916,
+   "hi": 0.12059267861216881,
+   "n_sources": 1,
+   "mean_severity": 5.0,
+   "play_reweighted": null
+  }
+ ],
+ "drivers": [
+  {
+   "code": "booked_again_good_experience",
+   "label": "First job went well, so they trusted it",
+   "n": 11,
+   "share": 1.0,
+   "lo": 0.7411599827511859,
+   "hi": 1,
+   "n_sources": 2,
+   "mean_severity": 1.6363636363636365,
+   "play_reweighted": null
+  },
+  {
+   "code": "booked_again_easy",
+   "label": "Booking was easy",
+   "n": 1,
+   "share": 0.09090909090909091,
+   "lo": 0.016231752262825964,
+   "hi": 0.3773646254862038,
+   "n_sources": 1,
+   "mean_severity": 1.0,
+   "play_reweighted": null
+  }
+ ],
+ "tone_by_source": {
+  "appstore": {
+   "negative": 50,
+   "positive": 42,
+   "neutral": 5
+  },
+  "playstore": {
+   "negative": 18,
+   "positive": 14,
+   "neutral": 7
+  }
+ },
+ "rebook_status_by_tone": {
+  "negative": {
+   "did_not_rebook": 44,
+   "unknown": 20,
+   "considering": 4
+  },
+  "neutral": {
+   "unknown": 11,
+   "rebooked_same": 1
+  },
+  "positive": {
+   "unknown": 41,
+   "rebooked_same": 11,
+   "considering": 4
+  }
+ },
+ "returners_vs_non_returners": [
+  {
+   "feature": "reactive_need",
+   "exposed_not_rebooked": 13,
+   "exposed_rebooked": 1,
+   "unexposed_not_rebooked": 31,
+   "unexposed_rebooked": 11,
+   "rr": 1.2580645161290323,
+   "ci_lo": 0.9981380509675053,
+   "ci_hi": 1.585678779812896,
+   "p": 0.05186930625442432,
+   "p_bh": 0.10373861250884864
+  },
+  {
+   "feature": "planned_need",
+   "exposed_not_rebooked": 5,
+   "exposed_rebooked": 2,
+   "unexposed_not_rebooked": 39,
+   "unexposed_rebooked": 10,
+   "rr": 0.8974358974358975,
+   "ci_lo": 0.5500609642957147,
+   "ci_hi": 1.4641853217811571,
+   "p": 0.664807484009214,
+   "p_bh": 0.664807484009214
+  },
+  {
+   "feature": "used_an_alternative",
+   "exposed_not_rebooked": 11,
+   "exposed_rebooked": 2,
+   "unexposed_not_rebooked": 33,
+   "unexposed_rebooked": 10,
+   "rr": 1.1025641025641024,
+   "ci_lo": 0.8297613491263466,
+   "ci_hi": 1.465056912500126,
+   "p": 0.5007965271142173,
+   "p_bh": 0.664807484009214
+  },
+  {
+   "feature": "expected_a_reminder",
+   "exposed_not_rebooked": 0,
+   "exposed_rebooked": 0,
+   "unexposed_not_rebooked": 44,
+   "unexposed_rebooked": 12,
+   "rr": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "p": null,
+   "p_bh": null
+  },
+  {
+   "feature": "had_a_problem_with_booking",
+   "exposed_not_rebooked": 43,
+   "exposed_rebooked": 1,
+   "unexposed_not_rebooked": 1,
+   "unexposed_rebooked": 11,
+   "rr": 11.727272727272728,
+   "ci_lo": 1.794666257856021,
+   "ci_hi": 76.63203396052712,
+   "p": 0.010150856572683687,
+   "p_bh": 0.04060342629073475
+  },
+  {
+   "feature": "found_via_people_they_know",
+   "exposed_not_rebooked": 0,
+   "exposed_rebooked": 0,
+   "unexposed_not_rebooked": 44,
+   "unexposed_rebooked": 12,
+   "rr": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "p": null,
+   "p_bh": null
+  }
+ ],
+ "segments": {
+  "service_category": {
+   "ac_appliance": {
+    "n": 22,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "cleaning": {
+    "n": 17,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "handyman": {
+    "n": 5,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "other": {
+    "n": 1,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "pest_paint": {
+    "n": 2,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "salon": {
+    "n": 3,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "_coverage": 0.368
+  },
+  "city": {
+   "Thane": {
+    "n": 1,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "_coverage": 0.007
+  },
+  "household_type": {
+   "_coverage": 0.0
+  },
+  "discovery_channel": {
+   "already_had_app": {
+    "n": 4,
+    "masked": true,
+    "not_rebooked_share": null
+   },
+   "_coverage": 0.029
+  }
+ },
+ "note": "Associations in public conversations, not cause. Silent non-returners leave no trace and are covered by the survey and interviews."
+}
