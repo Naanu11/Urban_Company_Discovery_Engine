@@ -1,0 +1,64 @@
+since: "2024-06-01"          # keep posts on or after this date
+
+apps:                         # CUSTOMER app only. Never add com.urbanclap.provider (that is the partner app).
+  urban: {play: com.urbanclap.urbanclap, ios: 1032480595}
+
+playstore:
+  languages: [en, hi]
+  per_star: 100               # reviews per star rating per language, so praise AND complaints are both seen
+
+youtube:
+  queries: ["Urban Company review", "Urban Company experience honest", "Urban Company vs local", "deep cleaning service at home India review",
+            "AC service at home India", "salon at home India review", "home cleaning service India worth it", "Urban Company bathroom cleaning", "Urban Company plumber electrician review"]
+  videos_per_query: 10
+  max_comment_pages: 5        # 100 comments per page; each search costs 100 of the free 10,000 daily API units
+
+company_docs:
+  folder: data/company_docs
+  chunk_chars: 900
+  # Public documents (download the PDFs by hand into the folder; NSE blocks scripts):
+  urls:
+    - https://nsearchives.nseindia.com/corporate/URBANCO_16102026160706_Urban_Company_Shareholders_Letter_Q2_FY27.pdf
+    - https://nsearchives.nseindia.com/corporate/URBANCO_17102026193006_Urban_Company_Transcript_16102026.pdf
+    - https://nsearchives.nseindia.com/corporate/URBANCO_23012026153501_UC_Shareholders_Letter_23012026.pdf
+    - https://nsearchives.nseindia.com/corporate/URBANCO_01112025144033_shareholdersletterfinal.pdf
+
+extraction:
+  backend: gemini            # gemini | anthropic | manual | rules   (rules = keyword baseline, no AI)
+  gemini_model: gemini-3.5-flash-lite      # model names change; copy a current one from Google AI Studio
+  anthropic_model: claude-haiku-5-5
+  max_docs: 150
+  per_source_cap: 180
+  temperature: 0.0
+  consistency_temperature: 0.7
+  sleep_seconds: 4
+  prompt_version: v1
+  manual_batch_size: 15
+
+scoring:
+  top_k: 5
+  min_cell: 30
+  weights: {reach: 0.25, severity: 0.15, proximity: 0.25, addressability: 0.25, evidence: 0.10}
+  sensitivity:
+    - {reach: 0.40, severity: 0.10, proximity: 0.20, addressability: 0.20, evidence: 0.10}
+    - {reach: 0.15, severity: 0.35, proximity: 0.20, addressability: 0.20, evidence: 0.10}
+    - {reach: 0.20, severity: 0.10, proximity: 0.40, addressability: 0.20, evidence: 0.10}
+    - {reach: 0.20, severity: 0.10, proximity: 0.15, addressability: 0.45, evidence: 0.10}
+    - {reach: 0.20, severity: 0.15, proximity: 0.20, addressability: 0.25, evidence: 0.20}
+  # Analyst-set priors. stage = where in the customer's chain it bites: 1 need arises, 2 notices need, 3 remembers Urban Company,
+  # 4 chooses it over alternatives, 5 completes booking. addressability = can a customer-side feature act on it, within the case
+  # constraints (no discounts, pricing, memberships, or changes to professionals). direction: barrier (blocks a rebooking) or driver.
+  priors:
+    no_need_in_window:           {stage: 1, proximity: 90, addressability: 10, direction: barrier, label: "No home need came up"}
+    did_not_know_service_due:    {stage: 2, proximity: 80, addressability: 90, direction: barrier, label: "Did not realise a service was due"}
+    forgot_or_did_not_think_of_uc: {stage: 3, proximity: 90, addressability: 90, direction: barrier, label: "Did not think of Urban Company when the need came"}
+    unsure_uc_covers_need:       {stage: 3, proximity: 80, addressability: 85, direction: barrier, label: "Unsure Urban Company covers this need"}
+    used_local_provider:         {stage: 4, proximity: 85, addressability: 55, direction: barrier, label: "Went to a local provider or someone they know"}
+    trust_in_unfamiliar_professional: {stage: 4, proximity: 70, addressability: 45, direction: barrier, label: "Unsure about an unfamiliar professional"}
+    earlier_booking_unsatisfying: {stage: 5, proximity: 75, addressability: 30, direction: barrier, label: "Earlier booking left them unsure or unhappy"}
+    price_felt_high:             {stage: 5, proximity: 70, addressability: 0, direction: barrier, label: "Price felt high (cannot change)"}
+    booking_friction:            {stage: 5, proximity: 80, addressability: 75, direction: barrier, label: "Booking felt hard or confusing"}
+    booked_again_good_experience: {stage: 4, proximity: 0, addressability: 0, direction: driver, label: "First job went well, so they trusted it"}
+    booked_again_easy:           {stage: 5, proximity: 0, addressability: 0, direction: driver, label: "Booking was easy"}
+    booked_again_reminder_or_planned: {stage: 2, proximity: 0, addressability: 0, direction: driver, label: "Planned or regular need"}
+    other:                       {stage: 3, proximity: 40, addressability: 40, direction: barrier, label: "Other reasons"}
