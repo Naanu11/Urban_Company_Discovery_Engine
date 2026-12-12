@@ -1,0 +1,17 @@
+{
+ "golden_total": 20,
+ "labelled": 20,
+ "date": "2026-12-12",
+ "accuracy_service_category": 0.95,
+ "accuracy_rebook_status": 0.8,
+ "macro_f1_rebook_status": 0.557,
+ "accuracy_primary_reason": 0.7,
+ "severity_within_1": 0.95,
+ "full_agreement": 0.5,
+ "quotes_dropped_as_ungrounded": 20,
+ "grounding_rate": 0.891,
+ "run_to_run_kappa_rebook": null,
+ "backend": "gemini",
+ "prompt_version": "v1",
+ "n_documents_extracted": 136
+}
